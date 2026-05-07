@@ -1,6 +1,6 @@
 import React, { useState } from "react"
 
-const PageSearch = ({ value, onChange, placeholder = "Search..." }) => {
+const PageSearch = ({ value, onChange, placeholder = "Search...", wrapClassName = "", inputClassName = "" }) => {
     const [internal, setInternal] = useState("")
     const controlled = typeof value === "string" && typeof onChange === "function"
     const current = controlled ? value : internal
@@ -15,10 +15,10 @@ const PageSearch = ({ value, onChange, placeholder = "Search..." }) => {
     }
 
     return (
-        <div className="page-search-wrap">
+        <div className={`page-search-wrap ${wrapClassName}`.trim()}>
             <input
                 type="search"
-                className="page-search-input"
+                className={`page-search-input ${inputClassName}`.trim()}
                 placeholder={placeholder}
                 value={current}
                 onChange={handleChange}

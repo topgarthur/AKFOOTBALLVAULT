@@ -15,6 +15,7 @@ import CategoryProducts from './components/CategoryProducts';
 import About from './components/About';
 import SupportPage from './components/SupportPage';
 import LegalPage from './components/LegalPage';
+import Chatbot from './components/Chatbot';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -40,6 +41,7 @@ function App() {
        <Route path='/makepayment' element={<Mpesapayment/>}/>
       </Routes>
      </main>
+     <Chatbot />
      <Footer />
 
     </div>

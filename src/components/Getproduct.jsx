@@ -160,26 +160,28 @@ const Getproduct = () => {
                             <div className="flat-text-block">
                                 <h4>Fast Delivery</h4>
                                 <p>Quick dispatch and reliable delivery options.</p>
-                                
-                                
+                                <img src="https://img.icons8.com/fluency/96/delivery.png" alt="Delivery" loading="lazy" />
                             </div>
                         </div>
                         <div className="col-md-3 col-6 mb-3">
                             <div className="flat-text-block">
                                 <h4>Easy Returns</h4>
                                 <p>Simple exchanges and returns for peace of mind.</p>
+                                <img src="https://img.icons8.com/fluency/96/return-purchase.png" alt="Returns" loading="lazy" />
                             </div>
                         </div>
                         <div className="col-md-3 col-6 mb-3">
                             <div className="flat-text-block">
                                 <h4>Secure Payments</h4>
                                 <p>Pay safely with trusted checkout methods.</p>
+                                <img src="https://img.icons8.com/fluency/96/bank-card-back-side.png" alt="Secure payments" loading="lazy" />
                             </div>
                         </div>
                         <div className="col-md-3 col-6 mb-3">
                             <div className="flat-text-block">
                                 <h4>Premium Quality</h4>
                                 <p>Gear selected for comfort, fit, and durability.</p>
+                                <img src="https://img.icons8.com/fluency/96/prize.png" alt="Premium quality" loading="lazy" />
                             </div>
                         </div>
                     </div>
